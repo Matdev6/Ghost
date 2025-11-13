@@ -23,20 +23,20 @@ export default function NaoExclusivos() {
         {
             name: "Dark Trap 137 bpm",
             price: "80,00",
-            img: "/beat1.jfif",
+            img: "/darkTrap.png",
             audio: "/beats/darktrap.wav",
         },
         {
             name: "Type Tz da Coronel x Raflow",
             price: "80,00",
-            img: "/beat2.jfif",
+            img: "/tz.png",
             audio: "/beats/BEAT 134BPM TYPE TZ.wav",
         },
         {
             name: "Type Js da Torre x Pdrin",
             price: "80,00",
-            img: "/beat3.jfif",
-            audio: "/beats/BEAT 134BPM TYPE TZ.wav",
+            img: "pdrin.png",
+            audio: "/beats/js.wav",
         },
     ];
 

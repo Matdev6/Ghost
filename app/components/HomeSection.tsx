@@ -32,7 +32,7 @@ export default function HomeSection() {
 					viewport={{ once: true }}
 					className="flex flex-col justify-center text-center md:text-left px-4 md:w-1/2 gap-5"
 				>
-					<p className="uppercase tracking-[0.25em] text-[#BB00FF] text-sm font-semibold">
+					<p className="uppercase tracking-[0.25em] text-[#BB00FF] text-sm font-semibold mt-4 sm:mt-0 ">
 						Produção musical independente
 					</p>
 
