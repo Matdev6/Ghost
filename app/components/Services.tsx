@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Mic, SlidersHorizontal, AudioWaveform, LucideIcon, Drum, Music } from "lucide-react";
+import { Mic, SlidersHorizontal, AudioWaveform, LucideIcon, Drum, Music, Brain } from "lucide-react";
 import { ReactElement } from "react";
 
 // 1. Tipo de serviço simplificado para usar apenas o componente de Ícone Lucide
@@ -32,8 +32,8 @@ export default function Services() {
                 "Crie beats exclusivos e personalizados para elevar sua música, dos clássicos aos mais inovadores.",
         },
          {
-            title: "Produção de Beats",
-            IconComponent: AudioWaveform, // Ícone Lucide
+            title: "Mentoria",
+            IconComponent: Brain, // Ícone Lucide
             description:
                 "Crie beats exclusivos e personalizados para elevar sua música, dos clássicos aos mais inovadores.",
         }

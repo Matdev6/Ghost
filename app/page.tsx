@@ -6,6 +6,7 @@ import BeatsExclusivos from "./components/BeatsExclusivos";
 import Services from "./components/Services";
 import About from "./components/About";
 import Footer from "./components/Footer";
+import NaoExclusivos from "./components/NãoExclusivo";
 
 
 export default function Home() {
@@ -18,6 +19,8 @@ export default function Home() {
 			<BeatsExclusivos />
 
 			<Services />
+
+			<NaoExclusivos />
 
 			<About />
 
