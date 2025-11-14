@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Mail, Instagram, Youtube, Linkedin, Music, AudioLines } from "lucide-react";
+import { Mail, Instagram, Youtube, Linkedin, Music, AudioLines, Phone } from "lucide-react";
 import { ReactNode } from "react";
 
 type RedesType = {
@@ -12,11 +12,11 @@ type RedesType = {
 
 const redes: RedesType[] = [
     {
-        icon: <Mail className="h-6 w-6" />,
-        name: "Email",
+        icon: <Phone className="h-6 w-6" />,
+        name: "WhatsApp",
         value: "contato@ghostlab.com",
         url: "#",
-        color: "from-purple-400 to-purple-600",
+        color: "from-green-400 to-green-600",
     },
     {
         icon: <Instagram className="h-6 w-6" />,
@@ -104,7 +104,7 @@ export default function About() {
                                 whileTap={{ scale: 0.97 }}
                                 className={`flex items-center gap-3 p-2 rounded-2xl bg-white/20 backdrop-blur-md shadow-md border border-white/40 hover:bg-linear-to-r ${rede.color} hover:text-white transition-all`}
                             >
-                                <span className="p-2 bg-white/30 rounded-full">{rede.icon}</span>
+                                <span className="p-2 bg-white/30 rounded-full shadow-sm">{rede.icon}</span>
                                 <div>
                                     <span className="font-medium text-lg">{rede.name}</span>
                                     <p className="text-sm opacity-80">{rede.value}</p>

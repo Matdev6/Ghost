@@ -58,7 +58,7 @@ export default function BeatsExclusivos() {
                                     onClick={() => openModalFunc(name, price, img)}
                                     className="w-40 py-2 rounded-lg bg-[#BB00FF] hover:bg-[#9b00d9] transition font-bold text-white shadow-md"
                                 >
-                                    Ver opções
+                                    Ver Informações
                                 </button>
 
                                 <button className="w-40 py-2 mt-2 rounded-lg border border-[#BB00FF] text-[#BB00FF] hover:bg-[#BB00FF]/10 transition font-medium">

@@ -73,6 +73,19 @@ export default function NaoExclusivosModal({ setOpenModal, name, price, img }: I
                         ))}
                     </div>
                 </div>
+                <div className="border-t border-white/10 bg-black/20 px-4 md:px-8 py-3 md:py-5 flex flex-col md:flex-row items-center justify-between gap-2 md:gap-4">
+                    <p className="text-neutral-300 text-xs md:text-sm">
+                        Licença não exclusiva, com qualidade profissional garantida.
+                    </p>
+                    <a
+                        href={'#'}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="px-4 md:px-6 py-2.5 rounded-lg bg-[#BB00FF] text-white font-semibold shadow-lg hover:shadow-[#BB00FF]/40 hover:bg-[#9b00d9] transition text-sm md:text-base"
+                    >
+                        Comprar via WhatsApp
+                    </a>
+                </div>
             </motion.div>
         </div>
     );

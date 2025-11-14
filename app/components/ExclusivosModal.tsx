@@ -10,7 +10,7 @@ interface InfoModalProps {
 
 export default function ExclusivosModal({ setOpenModal, name, price, img }: InfoModalProps) {
     const whatsappMessage = `Olá! Tenho interesse no beat "${name}" com a licença exclusiva por ${price}.`;
-    const whatsappUrl = `https://wa.me/5599999999999?text=${encodeURIComponent(whatsappMessage)}`;
+    const whatsappUrl = `https://wa.me/5531983312769?text=${encodeURIComponent(whatsappMessage)}`;
 
     return (
         <div

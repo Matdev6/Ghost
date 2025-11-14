@@ -93,7 +93,7 @@ export default function NaoExclusivos() {
                                     onClick={() => openModalFunc(beat)}
                                     className="w-40 py-2 rounded-lg bg-[#BB00FF] hover:bg-[#9b00d9] transition font-bold text-white shadow-md mb-2"
                                 >
-                                    Ver opções
+                                    Ver Informações
                                 </button>
 
                                 <button
